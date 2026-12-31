@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Ranjan Sharma</title>
+<meta name="claude:search" content="Portfolio website of Ranjan Sharma, music producer and sound designer. Visitors play extracts of his music on a circular spectrum disc, watch channel idents and promos he scored on a cinema screen with red seats, pluck eight tuned strings, and read about his clients, services and experience. Near-black, white and strong red, futuristic, musical.">
+<meta name="description" content="Ranjan Sharma, music producer and sound designer. 26 years of music and sound for TV channels, production houses and brands.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;600&family=Unbounded:wght@300..700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--red:#d90f2a;--hot:#ff2f45;--night:#0b0a10;--bg:light-dark(#fff,#19171f);--ink:light-dark(#0b0a10,#f7f5f8);--soft:light-dark(#55515e,#bdb8c6);--line:light-dark(#0b0a1033,#ffffff3a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Albert Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Unbounded,"Trebuchet MS",sans-serif;line-height:1.05;margin:0;text-wrap:balance}
+h2{font-size:clamp(28px,3.5vw,44px);font-weight:500;line-height:1.15}
+h3{font-size:18px;font-weight:500;line-height:1.35}
+p{margin:0;max-width:62ch}a{color:inherit;text-underline-offset:4px}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none}
+:focus-visible{outline:3px solid var(--hot);outline-offset:3px}
+.band{padding:clamp(56px,8vw,112px) max(5vw,20px)}.in{max-width:1240px;margin:auto}
+.dark{background:var(--night);color:#fff}.red{background:var(--red);color:#fff}.red :focus-visible,.dark :focus-visible{outline-color:#fff}
+
+header{display:flex;flex-wrap:wrap;gap:4px 24px;align-items:center;justify-content:space-between;padding:14px 0}
+header>a{font-weight:600;text-decoration:none}
+nav{display:flex;flex-wrap:wrap;gap:0 22px}nav a{text-decoration:none;padding:10px 0}nav a:hover{text-decoration:underline}
+#top{padding-top:0;padding-bottom:clamp(36px,5vw,64px)}
+.hero{display:grid;gap:28px clamp(28px,5vw,80px);align-items:center;margin-top:clamp(12px,2vw,28px)}
+h1{font-size:clamp(48px,16.5vw,104px);font-weight:400;line-height:1.02;letter-spacing:-.045em;margin-left:-.04em}h1 span{display:block}
+h1.live{position:relative}h1.live .ln{position:relative;width:max-content;white-space:pre}h1.live i{font-style:normal;position:relative}
+.ln::before,.ln::after{content:attr(data-t);position:absolute;left:0;top:0;opacity:0;pointer-events:none}.ln::before{color:var(--hot)}.ln::after{color:#fff}
+.ln.gl::before,.ln.gl::after{opacity:1}.ln::before{clip-path:inset(var(--a,0%) -1em var(--b,100%));transform:translateX(var(--x,0))}.ln::after{clip-path:inset(var(--c,0%) -1em var(--d,100%));transform:translateX(var(--y,0));background:var(--night)}
+#sparks{position:absolute;pointer-events:none;z-index:2}
+.lead{font-size:clamp(19px,2vw,23px);line-height:1.4;margin-top:22px;max-width:30ch}
+.disc{position:relative;width:min(100%,600px);aspect-ratio:1;margin:auto}
+.disc canvas{width:100%;height:100%;display:block;cursor:pointer;border-radius:50%;touch-action:manipulation}
+#play{position:absolute;inset:36.5%;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center}
+#play:hover{background:#fff;color:var(--red)}#play svg{width:38%;fill:currentColor}
+.now{display:flex;gap:14px;align-items:center;margin-top:24px;max-width:460px}
+.cred{max-width:460px;min-height:4.7em}
+.now input{flex:1;height:44px;margin:0;appearance:none;background:none;cursor:pointer}
+.now input::-webkit-slider-runnable-track{height:4px;background:linear-gradient(90deg,var(--hot) var(--p,0%),#ffffff59 var(--p,0%))}.now input::-webkit-slider-thumb{appearance:none;width:18px;height:18px;margin-top:-7px;border-radius:50%;background:#fff}
+.now input::-moz-range-track{height:4px;background:#ffffff59}.now input::-moz-range-progress{height:4px;background:var(--hot)}.now input::-moz-range-thumb{width:18px;height:18px;border:0;border-radius:50%;background:#fff}.now span{font-variant-numeric:tabular-nums}
+.tracks{list-style:none;margin:clamp(28px,4vw,48px) 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:0 28px}
+.tracks button{width:100%;text-align:left;padding:13px 0;border-top:1px solid #ffffff59;min-height:76px;line-height:1.35}
+.tracks b{display:block;font-weight:600}.tracks small{font-size:15px;color:#d5d0da}
+.tracks button:hover b{text-decoration:underline}
+.tracks [aria-pressed=true]{border-top:4px solid var(--hot);padding-top:10px}
+
+.top{display:grid;gap:16px;margin-bottom:clamp(28px,4vw,48px)}.top p{color:var(--soft)}
+.reel{display:grid;gap:32px 24px}
+figure{margin:0}.pick{position:relative;display:block;width:100%;padding:0;background:#000}.pick img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block}
+.pick svg{position:absolute;left:14px;bottom:14px;width:48px;height:48px;padding:14px;background:var(--red);fill:#fff;border-radius:50%}.pick:hover svg{background:#fff;fill:var(--red)}
+.pick[aria-pressed=true]{outline:4px solid var(--hot)}
+#cinema{width:100%}#cinema video{width:100%;aspect-ratio:16/9;display:block;background:#000;object-fit:contain;border:1px solid #ffffff40;animation:open .5s ease-out}
+@keyframes open{from{clip-path:inset(0 50%)}to{clip-path:inset(0)}}
+#seats{display:block;width:100%;margin-top:-1px}
+.bar{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center;justify-content:space-between;margin-top:14px}.bar p{line-height:1.35}.bar p b{display:block;font-weight:600}
+.bar div{display:flex;flex-wrap:wrap;gap:8px}.bar button{border:1px solid #ffffff80;padding:0 16px;min-height:44px}.bar button:hover{background:#fff;color:var(--night)}
+.film~.tracks [aria-pressed=true]{border-top:1px solid #ffffff59;padding-top:13px}.film .disc{display:none}.film .now,.film #now{visibility:hidden}[hidden]{display:none!important}
+figcaption{margin-top:12px;line-height:1.4}figcaption b{display:block;font-weight:600}figcaption span{color:var(--soft)}
+
+.does{display:grid;gap:0 48px}.does div{border-top:2px solid var(--ink);padding:18px 0 34px}.does p{margin-top:8px;color:var(--soft)}
+#services{padding-top:0}
+
+.names{font:400 clamp(20px,3vw,38px)/1.4 Unbounded,"Trebuchet MS",sans-serif;list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:.1em 1.1em}
+#clients h2{font-size:18px;margin-bottom:24px}
+
+.two{display:grid;gap:32px 64px}.two p+p{margin-top:14px}.two h2{margin-bottom:18px}
+.strings{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));align-items:end;margin-top:clamp(32px,5vw,56px);border-bottom:10px solid var(--hot)}
+.strings button{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;padding:0;touch-action:manipulation}
+.strings span{font:500 clamp(13px,2.1vw,24px) Unbounded,sans-serif;padding:8px 0}
+.strings i{width:calc(9px - var(--n)*.8px);background:var(--hot);height:calc(clamp(210px,30vw,340px)*var(--h))}
+.strings button:hover i{background:#fff}.pl i{animation:pl .7s linear}
+@keyframes pl{0%,20%,40%,60%,80%{transform:translateX(5px)}10%,30%,50%,70%,90%{transform:translateX(-4px)}100%{transform:none}}
+.hint{font-size:15px;margin-top:14px}
+
+.life{list-style:none;margin:0;padding:0}.life li{display:grid;gap:6px 48px;border-top:1px solid var(--line);padding:26px 0}
+.life time{font:500 18px/1.35 Unbounded,sans-serif}.life p{color:var(--soft);margin-top:6px}
+.tools{border-top:1px solid var(--line);padding-top:26px;color:var(--soft)}.tools b{color:var(--ink);font-weight:600}
+
+#contact h2{font-size:clamp(32px,5.6vw,72px);font-weight:400;letter-spacing:-.03em;max-width:15ch}
+#contact p{margin:22px 0 30px;font-size:20px}
+.go{display:inline-block;background:#fff;color:var(--night);font-weight:600;padding:16px 28px;margin:0 12px 12px 0;text-decoration:none}.go:hover{background:var(--night);color:#fff}
+.more{margin-top:40px}figcaption a{color:var(--soft)}figcaption a:hover{color:var(--ink)}
+footer{margin-top:clamp(56px,8vw,110px);padding-top:20px;border-top:1px solid #ffffff59;display:flex;flex-wrap:wrap;gap:8px 32px;justify-content:space-between;font-size:15px;color:#d5d0da}
+@media(max-width:480px){nav{gap:0 15px;font-size:15px}}
+@media(min-width:640px){.reel{grid-template-columns:repeat(3,minmax(0,1fr))}.does{grid-template-columns:1fr 1fr}.life li{grid-template-columns:200px 1fr}}
+@media(min-width:680px){.hero{grid-template-columns:1fr 1fr}.hero.film{grid-template-columns:minmax(0,.76fr) minmax(0,1fr)}h1{font-size:clamp(48px,8vw,104px)}}
+@media(min-width:900px){.does{grid-template-columns:repeat(3,1fr)}.two,.top{grid-template-columns:1fr 1fr;gap:32px 64px;align-items:end}.two{align-items:start}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.pl i,#cinema video{animation:none}}
+</style></head><body>
+
+<section class="band dark" id="top"><div class="in">
+<header><a href="#top">Ranjan Sharma</a><nav aria-label="Main"><a href="#work">Work</a><a href="#services">Services</a><a href="#swar">Swar</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav></header>
+<div class="hero">
+<div><h1><span>Ranjan </span><span>Sharma</span></h1>
+<p class="lead">Music producer and sound designer. 26 years of music and sound for TV channels, production houses and brands.</p>
+<div class="now"><input type="range" id="seek" min="0" max="36" step="0.1" value="0" aria-label="Position in track"><span id="time">0:00 / 0:36</span></div>
+<p id="now" class="cred" aria-live="polite"></p></div>
+<div class="disc"><canvas id="disc" aria-hidden="true"></canvas><button id="play" aria-label="Play"><svg viewBox="0 0 24 24" aria-hidden="true"><path/></svg></button></div>
+<div id="cinema" hidden><video id="screen" controls playsinline preload="none" tabindex="0"></video><svg id="seats" viewBox="0 0 620 96" aria-hidden="true"></svg>
+<div class="bar"><p id="film" aria-live="polite"></p><div><button id="prev">Previous</button><button id="next">Next</button><button id="shut">Back to music</button></div></div></div>
+</div>
+<ul class="tracks" id="tracks"></ul>
+<audio id="audio" preload="none"></audio>
+</div></section>
+
+<main>
+<section class="band" id="work"><div class="in">
+<div class="top"><h2>Heard on air</h2><p>Channel idents, promos and films. Pick one and it plays on the big screen at the top of the page.</p></div>
+<div class="reel" id="reel"></div><p class="more"><a href="https://www.youtube.com/@Sonic-Ranjan">See more on my YouTube channel</a></p></div></section>
+
+<section class="band" id="services"><div class="in"><div class="top"><h2>What I make</h2></div>
+<div class="does">
+<div><h3>Channel identity</h3><p>Station IDs, show openers, headline beds and signature tunes. Made for Zee News, News 18, India Today, Raj India, Sandesh and more.</p></div>
+<div><h3>Promos and commercials</h3><p>Music and sound design cut to picture, from Life OK and Star Pravah show promos to a Škoda Octavia film.</p></div>
+<div><h3>Songs and jingles</h3><p>Composition, arrangement and production, including the Chaalbaazi theme for the film House of Lies, election songs, a Dish TV jingle and songs for the Women and Child Welfare Ministry.</p></div>
+<div><h3>Documentary and corporate film</h3><p>Score and sound for National Geographic, Discovery and Infosys.</p></div>
+<div><h3>Podcasts and audio stories</h3><p>Editing, sound effects, original score and mastering, delivered to platform loudness standards.</p></div>
+<div><h3>Mixing and restoration</h3><p>Mixing, mastering, dialogue clean-up and repair of old or damaged recordings.</p></div>
+</div></div></section>
+
+<section class="band red" id="clients"><div class="in"><h2>Channels, networks and studios I have worked with</h2><ul class="names" id="names"></ul></div></section>
+
+<section class="band dark" id="swar"><div class="in"><div class="two">
+<h2>Indian instruments, built into software</h2>
+<div><p>I was a founding member of Swar Systems in India, makers of SwarShala, SwarPlug and SwarGroove, software used by music producers around the world.</p>
+<p>I ran the sampling sessions for more than 80 Indian instruments, recording each one in many layers, and helped shape how the software looked and worked.</p></div></div>
+<div class="strings" id="strings"></div><p class="hint">Pluck a string, or press keys 1 to 8. The tone is made by your browser, not taken from a Swar Systems library.</p>
+</div></section>
+
+<section class="band" id="experience"><div class="in"><div class="top"><h2>Experience</h2></div>
+<ul class="life">
+<li><time>2004 to now</time><div><h3>Freelance sound designer, music and podcast producer</h3><p>Films, animation, channel branding, commercials, jingles, songs and podcasts. I work directly with producers and directors, and with session musicians, singers and voice artists.</p></div></li>
+<li><time>2023</time><div><h3>Sound designer, Crime Kahaniyaan by Shams Tahir Khan, on Audible</h3><p>32 episodes: original background score, sound effects, clean-up, mixing and mastering.</p></div></li>
+<li><time>2001 to 2020</time><div><h3>Founding member, director and audio producer, Swar Systems India</h3><p>Sampled instruments, plugins and standalone music software.</p></div></li>
+<li><time>Before that</time><div><h3>Multimedia producer, Magic Software, New Delhi</h3><p>Recording, video shoots, editing and mixing for CD-ROM titles including Yoga, Mahabharata and India Mystica.</p></div></li>
+</ul>
+<p class="tools"><b>Studio:</b> Logic Pro, Pro Tools, Cubase and Ableton Live. <b>Training:</b> mixing and mastering, School of Audio Engineering.</p>
+</div></section></main>
+
+<section class="band red" id="contact"><div class="in"><h2>Tell me what it should sound like</h2>
+<p>Send me the film, the script or just the idea.</p>
+<a class="go" href="https://www.linkedin.com/in/ranjansharrma">Message me on LinkedIn</a><a class="go" href="https://www.youtube.com/@Sonic-Ranjan">Watch on YouTube</a>
+<footer><span>Ranjan Sharma, music producer and sound designer</span><span>Channel names and films belong to their owners and are shown as examples of my work.</span></footer></div></section>
+
+<script src="spectra.js"></script>
+<script>{
+const $=s=>document.querySelector(s),still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const T=[['chaalbaazi','Chaalbaazi','House of Lies, film theme song','Music and arrangement with Girish Sharma. Sung by Girish Sharma.','https://www.youtube.com/watch?v=4rjRmHhXyGQ'],['maula','Maula Maula','Song'],['golden','Golden Temple','Discovery Channel'],['gujarat','Gujarat election song','India Today'],['mindrocks','MindRocks','Event track'],['pti','Inspirational theme','Press Trust of India'],['omaa','O Maa O Baba','Women and Child Welfare Ministry'],['piya','Piya Base','Song']];
+const V=[['aajtak','Aaj Tak','Channel ident and theme','KC9EshyacHE'],['zee','Zee News','Channel ident'],['dodil','Life OK','“Do Dil Ek Jaan” promo','uLayFqkZIwA'],['jayostute','Star Pravah','“Jayostute” promo','SJ-S3cJJCbQ'],['nikhatto','Star TV','“Mera Nikhattu” promo','RUpYzL-TcBM'],['wion','WION','“Evolution” promo','Ui6eLaZKnbk'],['indiatoday','India Today','Ident, voiced by Amitabh Bachchan'],['priyanka','India Today','Ident, voiced by Priyanka Chopra','Tj-E9m48XZU'],['rajdeep','India Today','Rajdeep Sardesai promo','8CZZW_DoqHs'],['ghanta','Zee 24 Ghanta','Channel ident with tabla'],['marudhara','Zee Marudhara','Channel ident'],['gujariya','Channel V','“O Gujariya” promo','NcLL7uO3vBY'],['skoda','Škoda Octavia','“Light painting” film'],['bee','Pogo','Bee song for Galli Galli Sim Sim'],['women','Business Today','Powerful Women promo']];
+$('#names').innerHTML=['National Geographic','Discovery','India Today','Aaj Tak','Zee News','WION','Network 18','CNN-IBN','Star Plus','Life OK','Channel V','Pogo','ABP News','Press Trust of India','NewsX','B4U','Rajya Sabha TV','Audible','Prime Focus','Brown Hat Media'].map(n=>`<li>${n}</li>`).join('');
+$('#reel').innerHTML=V.map(([k,n,d,y])=>`<figure><button class="pick" aria-pressed="false" aria-label="Play ${n}, ${d}"><img src="video/${k}.jpg" alt="" loading="lazy"><svg viewBox="0 0 24 24"><path d="M6 2l15 10-15 10z"/></svg></button><figcaption><b>${n}</b><span>${d}</span>${y?` <a href="https://www.youtube.com/watch?v=${y}" aria-label="${n}, ${d}, on YouTube">YouTube</a>`:''}</figcaption></figure>`).join('');
+$('#tracks').innerHTML=T.map(([k,n,d],i)=>`<li><button data-i="${i}" aria-pressed="false"><b>${n}</b><small>${d}</small></button></li>`).join('');
+
+// Disc: angle is time, radius is pitch, brightness is loudness
+const N=240,B=36,cv=$('#disc'),g=cv.getContext('2d'),A=$('#audio'),P=$('#play'),seek=$('#seek');
+const data=T.map(([k])=>Uint8Array.from(atob(SPECTRA[k].s),c=>c.charCodeAt(0)));
+let now=0,S=0,base,hot,reveal=1,raf=0;
+function layer(rgb){const c=document.createElement('canvas');c.width=c.height=S;const x=c.getContext('2d'),R=S/2,r0=R*.31,h=(R*.98-r0)/B;x.translate(R,R);
+ for(let i=0;i<N;i++){const a=i/N*2*Math.PI-Math.PI/2;for(let b=0;b<B;b++){const e=data[now][i*B+b]/255;x.fillStyle=`rgba(${rgb},${(.1+.9*e*e).toFixed(2)})`;x.beginPath();const r=r0+b*h,w=2*Math.PI/N*(.3+.6*e);x.arc(0,0,r+h*.78,a,a+w);x.arc(0,0,r,a+w,a,true);x.fill()}}return c}
+function build(){S=Math.round(cv.clientWidth*Math.min(devicePixelRatio||1,2));if(!S)return;cv.width=cv.height=S;base=layer('255,255,255');hot=layer('255,47,69');draw()}
+const dur=()=>SPECTRA[T[now][0]].d,mmss=s=>Math.floor(s/60)+':'+String(Math.floor(s%60)).padStart(2,'0');
+function draw(){if(!base)return;const R=S/2,q=Math.min(1,A.currentTime/dur()),a0=-Math.PI/2,a=a0+q*2*Math.PI;
+ const wedge=(img,from,to)=>{if(to<=from)return;g.save();g.beginPath();g.moveTo(R,R);g.arc(R,R,R,from,to);g.clip();g.drawImage(img,0,0);g.restore()};
+ g.clearRect(0,0,S,S);if(reveal<1)wedge(base,a0,a0+reveal*2*Math.PI);else g.drawImage(base,0,0);
+ if(q>0){g.save();g.beginPath();g.moveTo(R,R);g.arc(R,R,R,a0,a);g.clip();g.clearRect(0,0,S,S);g.drawImage(hot,0,0);g.restore();
+  g.strokeStyle='#fff';g.lineWidth=S/200;g.beginPath();g.moveTo(R+Math.cos(a)*R*.3,R+Math.sin(a)*R*.3);g.lineTo(R+Math.cos(a)*R*.99,R+Math.sin(a)*R*.99);g.stroke()}
+ seek.value=A.currentTime;seek.style.setProperty('--p',q*100+'%');$('#time').textContent=mmss(A.currentTime)+' / '+mmss(dur())}
+function tick(){raf=0;let go=!A.paused;if(reveal<1){reveal=Math.min(1,reveal+.035);go=true}
+ draw();if(go)run()}
+const run=()=>{raf=raf||requestAnimationFrame(tick)};
+function icon(){const on=!A.paused;P.setAttribute('aria-label',on?'Pause':'Play');P.querySelector('path').setAttribute('d',on?'M5 3h5v18H5zM14 3h5v18h-5z':'M7 3l14 9-14 9z')}
+function pick(i,play){now=i;A.src=`audio/${T[i][0]}.mp3`;seek.max=dur();document.querySelectorAll('.tracks button').forEach((b,j)=>b.setAttribute('aria-pressed',j===i));
+ const [,n,d,c,y]=T[i],w=$('#now');w.textContent=`${n}. ${d}.${c?' '+c+' ':''}`;if(y){const l=document.createElement('a');l.href=y;l.textContent='Watch the full song';w.append(l)}reveal=still||!base?1:0;build();run();if(play)start()}
+function start(){A.play().catch(()=>{$('#now').textContent='This track could not play. Try another one.'})}
+P.onclick=()=>A.paused?start():A.pause();
+$('#tracks').onclick=e=>{const b=e.target.closest('button');if(!b)return;const i=+b.dataset.i;i===now&&!A.paused?A.pause():i===now?start():pick(i,true)};
+seek.oninput=()=>{A.currentTime=+seek.value;draw()};
+cv.onclick=e=>{const r=cv.getBoundingClientRect();let a=Math.atan2(e.clientY-r.top-r.height/2,e.clientX-r.left-r.width/2)+Math.PI/2;if(a<0)a+=2*Math.PI;const t=a/(2*Math.PI)*dur();
+ const go=()=>{A.currentTime=t;draw()};A.readyState?go():A.addEventListener('loadedmetadata',go,{once:true});if(A.paused)start()};
+// Cinema: the disc gives way to a screen while a video is showing
+const H=$('.hero'),C=$('#cinema'),F=$('#screen'),picks=[...document.querySelectorAll('.pick')];let film=-1;
+const seat=(x,y,w,h,f,e)=>`<path fill="${f}" d="M${x} ${y+h}V${y+w*.28}Q${x} ${y} ${x+w*.28} ${y}H${x+w*.72}Q${x+w} ${y} ${x+w} ${y+w*.28}V${y+h}z"/><path fill="none" stroke="${e}" stroke-width="2" d="M${x+1} ${y+w*.3}Q${x+1} ${y+1} ${x+w*.28} ${y+1}H${x+w*.72}Q${x+w-1} ${y+1} ${x+w-1} ${y+w*.3}"/>`;
+$('#seats').innerHTML=`<path fill="#fff" opacity=".1" d="M0 0H620L540 60H80z"/>`+[...Array(11)].map((_,i)=>seat(42+i*49.2,30,43,70,'#8f0c1e','#ff5a6b')).join('')+[...Array(9)].map((_,i)=>seat(4+i*68.6,56,62,60,'#d90f2a','#ff8d98')).join('');
+function show(i){film=(i+V.length)%V.length;const [k,n,d]=V[film];A.pause();
+ if(C.hidden){H.style.minHeight=innerWidth>=680?H.offsetHeight+'px':'';H.classList.add('film');C.hidden=false}
+ F.poster=`video/${k}.jpg`;F.src=`video/${k}.mp4`;F.setAttribute('aria-label',`${n}, ${d}`);
+ const b=document.createElement('b');b.textContent=n;$('#film').replaceChildren(b,d);picks.forEach((p,j)=>p.setAttribute('aria-pressed',j===film));
+ F.play().catch(()=>{});F.focus({preventScroll:true});
+ (innerWidth>=680?$('#top'):C).scrollIntoView({behavior:still?'auto':'smooth',block:'start'})}
+function shut(){if(C.hidden)return;F.pause();if(document.fullscreenElement)document.exitFullscreen();C.hidden=true;H.classList.remove('film');H.style.minHeight='';picks.forEach(p=>p.setAttribute('aria-pressed',false));build()}
+picks.forEach((p,i)=>p.onclick=()=>show(i));$('#prev').onclick=()=>show(film-1);$('#next').onclick=()=>show(film+1);
+$('#shut').onclick=()=>{shut();P.focus({preventScroll:true})};F.onended=shut;F.onplay=()=>A.pause();
+A.onplay=()=>{shut();icon();run()};A.onpause=()=>{icon();run()};A.onended=()=>pick((now+1)%T.length,true);
+icon();pick(0,false);
+const ro=new ResizeObserver(()=>{if(Math.abs(cv.clientWidth*Math.min(devicePixelRatio||1,2)-S)>2)build()});ro.observe(cv);
+
+// Eight strings in just intonation, plucked with a short feedback delay (Karplus-Strong)
+const sw=['Sa','Re','Ga','Ma','Pa','Dha','Ni','Sa'],ra=[1,9/8,5/4,4/3,3/2,5/3,15/8,2];let ac;
+$('#strings').innerHTML=sw.map((s,i)=>`<button aria-label="${s}${i===7?', upper octave':''}" style="--n:${i};--h:${(1/ra[i]).toFixed(3)}"><span>${s}</span><i></i></button>`).join('');
+const st=[...document.querySelectorAll('.strings button')];
+function pluck(i){ac=ac||new (window.AudioContext||webkitAudioContext)();ac.resume();A.pause();F.pause();const sr=ac.sampleRate,f=138.59*ra[i],p=Math.round(sr/f),n=sr*2.6|0,b=ac.createBuffer(1,n,sr),d=b.getChannelData(0);
+ for(let k=0;k<p;k++)d[k]=Math.random()*2-1;for(let k=p;k<n;k++)d[k]=.4985*(d[k-p]+d[k-p+1]);for(let k=0;k<n;k++)d[k]*=.5*(1-k/n);
+ const s=ac.createBufferSource();s.buffer=b;s.connect(ac.destination);s.start();st[i].classList.remove('pl');void st[i].offsetWidth;st[i].classList.add('pl')}
+st.forEach((b,i)=>b.onclick=()=>pluck(i));
+// The name: a looping short circuit. Letters flicker, slices jitter, arcs jump and sparks fall.
+if(!still)document.fonts.load('400 80px Unbounded').catch(()=>{}).then(()=>{
+ const h=$('h1'),R=Math.random,pickOne=a=>a[R()*a.length|0];
+ h.setAttribute('aria-label','Ranjan Sharma');h.setAttribute('role','heading');h.setAttribute('aria-level','1');h.classList.add('live');
+ const lines=[...h.children].map(l=>{const t=l.textContent.trim();l.className='ln';l.dataset.t=t;l.setAttribute('aria-hidden','true');l.innerHTML=[...t].map(c=>`<i>${c}</i>`).join('');return l});
+ const L=[...h.querySelectorAll('i')],cv=document.createElement('canvas'),g=cv.getContext('2d');cv.id='sparks';cv.setAttribute('aria-hidden','true');h.append(cv);
+ const M=20,B=130;let W,HH,edge=[],bits=[],arcs=[],seen=true,last=0;
+ function fit(){const b=h.getBoundingClientRect(),dpr=Math.min(devicePixelRatio||1,2),cs=getComputedStyle(h);W=b.width+M*2;HH=b.height+M+B;
+  cv.width=W*dpr;cv.height=HH*dpr;cv.style.cssText=`left:${-M}px;top:${-M}px;width:${W}px;height:${HH}px`;
+  // find points along the outline of every letter, so sparks leave the letters themselves
+  const o=document.createElement('canvas');o.width=W;o.height=HH;const q=o.getContext('2d',{willReadFrequently:true});q.font=`${cs.fontWeight} ${cs.fontSize} ${cs.fontFamily}`;
+  edge=L.map(l=>{const r=l.getBoundingClientRect(),m=q.measureText(l.textContent),x=r.left-b.left+M,y=r.top-b.top+M;q.clearRect(0,0,W,HH);q.fillText(l.textContent,x,y+m.fontBoundingBoxAscent);
+   const d=q.getImageData(0,0,o.width,o.height).data,w=o.width,e=[];for(let j=1;j<o.height-1;j+=2)for(let i=1;i<w-1;i+=2){const k=(j*w+i)*4+3;if(d[k]>128&&(d[k-4]<128||d[k+4]<128||d[k-w*4]<128||d[k+w*4]<128))e.push([i,j])}return e.length?e:[[x,y]]});
+  g.setTransform(dpr,0,0,dpr,0,0)}
+ function burst(i,n){const [x,y]=pickOne(edge[i]);for(;n--;){const a=R()*6.283,v=60+R()*260;bits.push({x,y,vx:Math.cos(a)*v,vy:Math.sin(a)*v-90,t:0,life:.35+R()*.75,c:R()<.6?'#ff2f45':'#fff'})}}
+ function arc(i){const a=pickOne(edge[i]),j=i%6===5?i-1:i+1;let b=pickOne(edge[j]);for(let k=0;k<12;k++){const c=pickOne(edge[j]);if(Math.hypot(c[0]-a[0],c[1]-a[1])<Math.hypot(b[0]-a[0],b[1]-a[1]))b=c}arcs.push({a,b,t:0,life:.22})}
+ const wait=ms=>new Promise(r=>setTimeout(r,ms)),loop=async f=>{for(;;){if(seen&&!document.hidden)await f();else await wait(400)}};
+ // one letter dips twice, like a tube losing contact; kept to two dips so it never strobes
+ loop(async()=>{const i=R()*L.length|0,l=L[i];l.style.opacity=.25;burst(i,10);await wait(70);l.style.opacity=1;l.style.color='var(--hot)';await wait(110);l.style.opacity=.4;arc(i);await wait(80);l.style.opacity=1;await wait(320);l.style.color='';await wait(500+R()*700)});
+ // slices of a line slip sideways
+ loop(async()=>{const l=pickOne(lines),u=()=>((R()-.5)*.22).toFixed(3)+'em';l.classList.add('gl');for(let k=0;k<6;k++){const a=10+R()*60,c=10+R()*60,z=l.style;z.setProperty('--a',a+'%');z.setProperty('--b',88-a-R()*12+'%');z.setProperty('--c',c+'%');z.setProperty('--d',90-c-R()*8+'%');z.setProperty('--x',u());z.setProperty('--y',u());z.transform=`translate(${(R()-.5)*6}px,${(R()-.5)*3}px)`;await wait(55)}l.classList.remove('gl');l.style.transform='';burst(R()*L.length|0,22);await wait(900+R()*1300)});
+ // small nervous shake on single letters between the bigger slips
+ loop(async()=>{const l=pickOne(L);for(let k=0;k<5;k++){l.style.left=(R()-.5)*4+'px';l.style.top=(R()-.5)*4+'px';await wait(45)}l.style.left=l.style.top='';await wait(150+R()*350)});
+ function draw(t){requestAnimationFrame(draw);const dt=Math.min((t-last)/1000,.05);last=t;if(!seen)return;g.clearRect(0,0,W,HH);g.lineCap='round';
+  if(R()<dt*2.5)burst(R()*L.length|0,3);
+  bits=bits.filter(p=>(p.t+=dt)<p.life);for(const p of bits){p.vy+=620*dt;p.x+=p.vx*dt;p.y+=p.vy*dt;g.globalAlpha=1-p.t/p.life;g.strokeStyle=p.c;g.lineWidth=1.8;g.beginPath();g.moveTo(p.x,p.y);g.lineTo(p.x-p.vx*.03,p.y-p.vy*.03);g.stroke()}
+  arcs=arcs.filter(p=>(p.t+=dt)<p.life);g.globalAlpha=1;for(const {a,b} of arcs){g.beginPath();g.moveTo(...a);for(let k=1;k<7;k++)g.lineTo(a[0]+(b[0]-a[0])*k/7+(R()-.5)*14,a[1]+(b[1]-a[1])*k/7+(R()-.5)*14);g.lineTo(...b);g.strokeStyle='#ff2f45';g.lineWidth=3.5;g.stroke();g.strokeStyle='#fff';g.lineWidth=1.2;g.stroke()}}
+ fit();new ResizeObserver(fit).observe(h);new IntersectionObserver(e=>seen=e[0].isIntersecting).observe(h);requestAnimationFrame(draw)});
+addEventListener('keydown',e=>{if(e.key==='Escape'&&!document.fullscreenElement)shut();if(e.metaKey||e.ctrlKey||e.altKey||e.repeat)return;const i='12345678'.indexOf(e.key);if(i>=0)pluck(i)});
+}</script></body></html>
